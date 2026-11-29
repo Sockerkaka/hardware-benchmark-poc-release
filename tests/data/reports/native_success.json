@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "run_id": "01520fac-dac6-43b7-96cc-6a43a32bf2bb",
+  "started_at": "2026-10-18T13:50:43.528326+00:00",
+  "finished_at": "2026-10-18T13:50:48.365133+00:00",
+  "hardware": {
+    "schema_version": "0.1",
+    "collected_at": "2026-10-18T13:50:43.528358+00:00",
+    "system": {
+      "operating_system": "Windows",
+      "os_release": "11",
+      "architecture": "ARM64",
+      "python_version": "3.14.7",
+      "physical_cpu_core_count": 12,
+      "logical_cpu_count": 12
+    },
+    "devices": [
+      {
+        "device_id": "cpu_0",
+        "name": "Snapdragon(R) X 12-core X1E80100 @ 3.40 GHz",
+        "manufacturer": "Qualcomm Technologies Inc",
+        "sources": [
+          "windows_cim"
+        ],
+        "device_type": "cpu",
+        "attributes": {
+          "scope": "package",
+          "physical_core_count": 12,
+          "logical_processor_count": 12
+        }
+      },
+      {
+        "device_id": "gpu_0",
+        "name": "Qualcomm(R) Adreno(TM) X1-85 GPU",
+        "manufacturer": "Qualcomm Incorporated",
+        "sources": [
+          "windows_cim"
+        ],
+        "device_type": "gpu",
+        "attributes": {
+          "integrated": null,
+          "driver_name": null,
+          "driver_version": "31.0.133.1",
+          "pci_address": null
+        }
+      },
+      {
+        "device_id": "memory_0",
+        "name": "System memory",
+        "manufacturer": null,
+        "sources": [
+          "psutil.virtual_memory"
+        ],
+        "device_type": "memory",
+        "attributes": {
+          "memory_role": "system",
+          "total_bytes": 16757260288
+        }
+      }
+    ],
+    "collection_results": {
+      "cpu": {
+        "status": "ok",
+        "message": null
+      },
+      "gpu": {
+        "status": "ok",
+        "message": null
+      },
+      "memory": {
+        "status": "ok",
+        "message": null
+      }
+    }
+  },
+  "software": {
+    "application_version": "0.1.0",
+    "python_version": "3.14.7",
+    "numpy_version": "2.5.4",
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "effective_thread_count": null
+  },
+  "benchmark": {
+    "status": "ok",
+    "result": {
+      "benchmark_name": "numpy_cpu_sum_of_squares",
+      "benchmark_version": "1.0",
+      "backend": "numpy",
+      "requested_device": "cpu",
+      "actual_device": "cpu",
+      "dtype": "float64",
+      "shape": [
+        128,
+        128
+      ],
+      "seed": 42,
+      "random_generator": "PCG64",
+      "warmup_runs": 2,
+      "measured_runs": 5,
+      "input_bytes": 131072,
+      "estimated_array_working_bytes": 262144,
+      "max_input_bytes": 67108864,
+      "max_working_bytes": 134217728,
+      "timed_region": "square allocation + elementwise square + sum reduction + Python float conversion",
+      "dataset_generation": {
+        "samples_seconds": [
+          0.03210369999578688
+        ],
+        "mean_seconds": 0.03210369999578688,
+        "median_seconds": 0.03210369999578688,
+        "minimum_seconds": 0.03210369999578688,
+        "maximum_seconds": 0.03210369999578688
+      },
+      "workload": {
+        "samples_seconds": [
+          1.239999255631119e-05,
+          1.0899995686486363e-05,
+          9.900002623908222e-06,
+          9.199997293762863e-06,
+          8.800008799880743e-06
+        ],
+        "mean_seconds": 1.0239999392069877e-05,
+        "median_seconds": 9.900002623908222e-06,
+        "minimum_seconds": 8.800008799880743e-06,
+        "maximum_seconds": 1.239999255631119e-05
+      },
+      "checksum": 5440.111481238386,
+      "reference_checksum": 5440.111481238385,
+      "validation_relative_tolerance": 1e-12,
+      "validation_absolute_tolerance": 1e-12
+    },
+    "error": null
+  },
+  "requested_configuration": {
+    "rows": 128,
+    "columns": 128,
+    "seed": 42,
+    "warmup_runs": 2,
+    "measured_runs": 5,
+    "max_input_bytes": 67108864,
+    "max_working_bytes": 134217728
+  },
+  "warnings": [
+    "This workload is a NumPy float64 baseline, not a general CPU/ML score.",
+    "Thread environment variables are recorded; effective runtime thread counts are unknown."
+  ]
+}

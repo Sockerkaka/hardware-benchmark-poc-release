@@ -1,0 +1,18 @@
+Slot: 0000:01:00.0
+Class: VGA compatible controller [0300]
+Vendor: Example Vendor [1234]
+Device: Example GPU [5678]
+Driver: example_driver
+Module: example_driver
+Module: alternative_driver
+FutureTag: ignored
+
+Slot: 0000:02:00.0
+Class: 3D controller [0302]
+Vendor: Another Vendor [abcd]
+Device: Second GPU [ef01]
+
+Slot: 0000:03:00.0
+Class: Ethernet controller [0200]
+Vendor: Network Vendor [1111]
+Device: Network adapter [2222]

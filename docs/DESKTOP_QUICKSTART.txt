@@ -1,0 +1,23 @@
+HARDWARE WORKLOAD PROOF OF CONCEPT — WINDOWS PREVIEW
+
+This is a local demonstration of bounded synthetic CPU workloads. It is not a
+validated benchmark, hardware ranking or recommendation. A specific portable build
+must be built and tested before distribution; this text does not establish that a
+build exists or works on your machine.
+
+If a verified Windows preview ZIP is provided, extract it completely, keep its
+application and _internal folder together, and open HardwareBenchmark.exe. The
+launcher shows what the current RF demonstration runs, its progress and outcome;
+results are saved locally in a new folder. The default path is under your user
+profile in HardwareBenchmark/Results. Review any result for machine information
+before sharing it. Results are not automatically uploaded.
+
+Cancel requests a cooperative stop and may wait for the current stage. An exposed
+Stop now requests worker termination and can lose the active work; completed
+records should remain where successfully saved. No hard termination time is
+promised. If a run or report fails, keep the available logs, choose a writable
+new output folder and inspect the displayed error; do not disable security software.
+
+For console options open COMMANDS.md or run HardwareBenchmarkCLI.exe --help.
+No GPU/NPU execution, other-machine support or scientific-quality comparison is
+implied by the preview. The optional CNN path is separate from the default RF path.

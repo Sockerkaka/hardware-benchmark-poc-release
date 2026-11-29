@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hardware-benchmark"
+version = "0.1.0"
+description = "Hardware discovery and reproducible CPU workload measurements"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0,<3", "psutil>=7.0,<8"]
+
+[project.optional-dependencies]
+cnn = ["torch==2.14.1+cpu", "numpy==2.5.4"]
+desktop-build = ["pyinstaller==6.22.3"]
+ml = ["scikit-learn==1.9.1", "scipy==1.18.1", "joblib==1.6.0", "threadpoolctl==3.7.0"]
+dev = ["pytest>=8,<10", "pyright>=1.1,<2", "ruff>=0.11,<1", "types-psutil>=7,<8"]
+
+[project.scripts]
+hardware-benchmark = "hardware_benchmark.cli:main"
+
+[project.gui-scripts]
+hardware-benchmark-desktop = "hardware_benchmark.desktop.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hardware_benchmark = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib -ra"
+markers = ["ml: requires the optional pinned ML runtime"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "ANN", "TRY004"]
+
+[tool.pyright]
+include = ["src", "tests"]
+extraPaths = ["src"]
+typeCheckingMode = "strict"
+pythonVersion = "3.12"
+venvPath = "."
+venv = ".venv"

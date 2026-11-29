@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "run_id": "simulated-error-fixture",
+  "started_at": "2026-10-18T13:50:43.528326+00:00",
+  "finished_at": "2026-10-18T13:50:48.365133+00:00",
+  "hardware": {
+    "schema_version": "0.1",
+    "collected_at": "2026-10-18T13:50:43.528358+00:00",
+    "system": {
+      "operating_system": "Windows",
+      "os_release": "11",
+      "architecture": "ARM64",
+      "python_version": "3.14.7",
+      "physical_cpu_core_count": 12,
+      "logical_cpu_count": 12
+    },
+    "devices": [
+      {
+        "device_id": "cpu_0",
+        "name": "Snapdragon(R) X 12-core X1E80100 @ 3.40 GHz",
+        "manufacturer": "Qualcomm Technologies Inc",
+        "sources": [
+          "windows_cim"
+        ],
+        "device_type": "cpu",
+        "attributes": {
+          "scope": "package",
+          "physical_core_count": 12,
+          "logical_processor_count": 12
+        }
+      },
+      {
+        "device_id": "gpu_0",
+        "name": "Qualcomm(R) Adreno(TM) X1-85 GPU",
+        "manufacturer": "Qualcomm Incorporated",
+        "sources": [
+          "windows_cim"
+        ],
+        "device_type": "gpu",
+        "attributes": {
+          "integrated": null,
+          "driver_name": null,
+          "driver_version": "31.0.133.1",
+          "pci_address": null
+        }
+      },
+      {
+        "device_id": "memory_0",
+        "name": "System memory",
+        "manufacturer": null,
+        "sources": [
+          "psutil.virtual_memory"
+        ],
+        "device_type": "memory",
+        "attributes": {
+          "memory_role": "system",
+          "total_bytes": 16757260288
+        }
+      }
+    ],
+    "collection_results": {
+      "cpu": {
+        "status": "ok",
+        "message": null
+      },
+      "gpu": {
+        "status": "ok",
+        "message": null
+      },
+      "memory": {
+        "status": "ok",
+        "message": null
+      }
+    }
+  },
+  "software": {
+    "application_version": "0.1.0",
+    "python_version": "3.14.7",
+    "numpy_version": "2.5.4",
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "effective_thread_count": null
+  },
+  "benchmark": {
+    "status": "error",
+    "result": null,
+    "error": "MemoryError: simulated allocation failure; no allocation was attempted"
+  },
+  "requested_configuration": {
+    "rows": 128,
+    "columns": 128,
+    "seed": 42,
+    "warmup_runs": 2,
+    "measured_runs": 5,
+    "max_input_bytes": 67108864,
+    "max_working_bytes": 134217728
+  },
+  "warnings": [
+    "Simulated failure fixture derived from a native report; not a measured failed run.",
+    "This workload is a NumPy float64 baseline, not a general CPU/ML score.",
+    "Thread environment variables are recorded; effective runtime thread counts are unknown."
+  ]
+}

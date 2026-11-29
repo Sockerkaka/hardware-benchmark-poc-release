@@ -1,0 +1,33 @@
+{
+  "source_uncommitted_hashes": {
+    "agent-design-and-project-goals-documentations/competition_rules_and_goals.md": "C0F7BA6AB8A4AE505B473D2D635BEE661272F01DA77E836D842B53B7E342F2C7",
+    "agent-design-and-project-goals-documentations/task_tree.md": "B52AC4025F46B2B82709692C998F91504DC3F4B6E7CBE63E7B9FCA2214E5B063",
+    "docs/balanced_backend_first_plan.md": "573B3CBAD0A3372DCE8597128CFF6495D32F2E923CC98B0842CFB4C14802BF3C",
+    "docs/documentation_map.md": "ADC7E75F5EE287869AA610F9DF5FAA60FB52B45C76B843B848F49DB4591E797A",
+    "docs/measurement_01_implementation_packet.md": "27220102849EB1EC97127F1313FBB819C85A8CB4016C90C53D2C14CA9A84FCDD",
+    "docs/releases/2026-10-25/README.md": "CA4E9EEA1E62344DF1E51934BD1871F4F0710A9CBA5FBB4F7808DA52CBD809E8",
+    "docs/shared_chapter_telemetry_game_plan.md": "72851416F7BFAE2E7A8BCAD296E2316EBC012E514F5D6B94F96EDBAC4BE45EE7",
+    "docs/unified_session_design_packet.md": "3D8894BD327DCF09ABBD24DE1B7C7205EFEDB32E595777D87C480C4665C66A9A",
+    "src/hardware_benchmark/experiments/lifecycle_contract.md": "D216326871F0AD3ECE962CEC10C9A5B6E22C25F21CB33A393E4B55D7AB83810C",
+    "src/hardware_benchmark/experiments/session_composition_contract.md": "B22DBE7FC2740D03912E34348AF1C6A15FBAF74F79DBAAADF61096F14140C11C",
+    "src/hardware_benchmark/main_design.md": "DACAFA0F7206D7E908F06EA470773B5CD6AC4B6692D69524E794D9C48DB3732E",
+    "src/hardware_benchmark/reports/reports_design.md": "2B0E2D094CBA336396E86214AA745EAA4704C49209A6E3C7AE3F617CB988347D",
+    "docs/combined_session_results_example.md": "B3FC249351306B402746ABF3893698CA195F2E85442697E60DD70A7FEA892F11",
+    "docs/examples/combined_session_partial.example.json": "5B02335796D2899A5A4794EE49DEAEF0866C651F7381127F0F4EB2E06F026EBC",
+    "docs/research/mvp-presentation-documentation-delta-2026-11-07.md": "35E0A6806B2E7066AA3C1D1BFD00E9E482D2E7BB181B7C7B7D9EAC48BF0BEFB3",
+    "docs/rf_cnn_chapter_implementation_packet.md": "8828CDD9603A676A06F7AF0F99401214D5946764E56CE15EC17CC00134E20BC4",
+    "src/hardware_benchmark/reports/cnn_chapter.py": "F9B50CEC649B9FB33A6F1E5CAF8039C57C64D08C8B8899AD82790F3F296F9BB3",
+    "src/hardware_benchmark/reports/rf_chapter.py": "5FF447D0E2C33DDDE3BA703386B97B28AF88804917BE09E3CEEDDF9F1AB2D55C",
+    "tests/unit/test_cnn_chapter.py": "4B2767CF459FC67EEF0177E5A3006239532F869AD59AF68E0968E1985613EEE8",
+    "tests/unit/test_rf_chapter.py": "BC101AF2A079E808970A2204FEB07DA58E684BB39EF149B3C559C4EAD1D759EC"
+  },
+  "removed_new_checkout_files": 1357,
+  "removed_bytes": 24845990,
+  "note": "Original source and its uncommitted files were not changed. RF/CNN adapters were copied byte-for-byte at import, then their shared Metric and Statistics types were centralized; their unit tests were copied unchanged. Original planning and MVP delta were distilled into POC_SCOPE.md, not copied wholesale. Archived data remain in the original private checkout.",
+  "copied_uncommitted_at_import": [
+    "src/hardware_benchmark/reports/cnn_chapter.py",
+    "src/hardware_benchmark/reports/rf_chapter.py",
+    "tests/unit/test_cnn_chapter.py",
+    "tests/unit/test_rf_chapter.py"
+  ]
+}
